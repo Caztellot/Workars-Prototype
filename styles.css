@@ -1701,3 +1701,11 @@ nav a {
   .laurel-entry:nth-child(odd) .laurel-entry-body { padding-left: 0.65rem; }
   .laurel-entry:nth-child(even) .laurel-entry-body { padding-right: 0.65rem; }
 }
+
+/* Document pages (product overview, privacy, terms) */
+.workars-doc { max-width: 900px; }
+.workars-doc h2 { color: var(--primary); font-size: clamp(1.6rem, 3.5vw, 2.3rem); letter-spacing: -0.04em; margin: 0 0 1rem; }
+.workars-doc p { color: var(--muted); line-height: 1.7; }
+.workars-doc-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+#structure .structure-stack + .structure-stack { margin-top: 1.5rem; }
+#structure .policy-banner { margin-top: 2rem; }
