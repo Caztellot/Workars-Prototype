@@ -117,8 +117,56 @@
             <p>Validate whether people understand the Industries and Portfolios sections, the project-level evidence model, and the limits of Aura Trust and Veritas Core. Do not add real listings, personal data, scoring, or higher-risk categories without evidence, appropriate controls, and professional review.</p>
         </div>
       </section>
+      <section id="work-with-us" class="section alt-bg">
+        <div class="container workars-waitlist">
+          <div>
+            <span class="eyebrow">Work with us</span>
+            <h2>Interested in working with C-12 or Workars?</h2>
+            <p>Tell us a little about yourself and how you would like to collaborate. We will review every message and reply by email if there is a fit.</p>
+          </div>
+          <form class="workars-waitlist-form" id="collab-form" novalidate>
+            <label for="collab-name">Full name</label>
+            <input id="collab-name" name="name" type="text" autocomplete="name" maxlength="120" required />
+            <label for="collab-email">Email</label>
+            <input id="collab-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+            <label for="collab-location">City and country (optional)</label>
+            <input id="collab-location" name="location" type="text" autocomplete="address-level2" maxlength="120" />
+            <label for="collab-area">Area of interest</label>
+            <select id="collab-area" name="area" required>
+              <option value="" selected disabled>Choose an area</option>
+              <option value="engineering">Engineering</option>
+              <option value="design">Design</option>
+              <option value="product">Product</option>
+              <option value="marketing">Marketing and content</option>
+              <option value="sales">Sales and partnerships</option>
+              <option value="operations">Operations</option>
+              <option value="legal">Legal and compliance</option>
+              <option value="community">Community and support</option>
+              <option value="other">Other</option>
+            </select>
+            <label for="collab-availability">Availability</label>
+            <select id="collab-availability" name="availability" required>
+              <option value="" selected disabled>Choose your availability</option>
+              <option value="full_time">Full-time</option>
+              <option value="part_time">Part-time</option>
+              <option value="freelance">Freelance or project-based</option>
+              <option value="volunteer">Volunteer or advisor</option>
+            </select>
+            <label for="collab-link">Portfolio, LinkedIn or website (optional)</label>
+            <input id="collab-link" name="link" type="url" maxlength="300" placeholder="https://" />
+            <label for="collab-message">How would you like to collaborate?</label>
+            <textarea id="collab-message" name="message" rows="5" maxlength="1500" required></textarea>
+            <label class="waitlist-consent"><input type="checkbox" name="consent" required /> <span>I agree that Workars may store this information to review my interest and contact me by email. (You can cancel it at any time).</span></label>
+            <input class="waitlist-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button class="primary-button" type="submit">Send</button>
+            <p class="waitlist-status" role="status" aria-live="polite"></p>
+            <p class="waitlist-fineprint"><a href="privacy.html">Privacy</a></p>
+          </form>
+        </div>
+      </section>
     </main>
     <footer class="site-footer"><div class="container footer-row"><a href="index.html">Workars.com</a><span><a href="industries.html">Industries</a> <span class="footer-separator">•</span> <a href="portfolios.html">Portfolios</a> <span class="footer-separator">•</span> <a href="laurel.html">Laurel</a> <span class="footer-separator">•</span> <a href="aura.html">Aura Trust</a> <span class="footer-separator">•</span> <a href="privacy.html">Privacy</a> <span class="footer-separator">•</span> <a href="terms.html">Terms</a> <span class="footer-separator">•</span> <a href="product-overview.html">Product overview</a></span></div></footer>
     <script src="i18n.js" defer></script>
+    <script src="collaborate.js" defer></script>
   </body>
 </html>
