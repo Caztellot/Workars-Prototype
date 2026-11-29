@@ -69,6 +69,32 @@
       "Sinais podem contextualizar uma decisão; nunca garantem uma pessoa, um emprego ou um resultado."
     ],
     "Industries and Portfolios": ["Industries y Portfolios", "Industries e Portfolios"],
+    "Choose how you want to explore.": ["Elige cómo quieres explorar.", "Escolha como você quer explorar."],
+    "Explore the concept as a person looking for work or as an employer. Examples are fictional; there are no active listings, accounts, or hiring tools.": [
+      "Explora el concepto como persona que busca trabajo o como empleador. Los ejemplos son ficticios; no hay ofertas activas, cuentas ni herramientas de contratación.",
+      "Explore o conceito como pessoa em busca de trabalho ou como empregador. Os exemplos são fictícios; não há vagas ativas, contas nem ferramentas de contratação."
+    ],
+    "For people looking for work": ["Para quienes buscan trabajo", "Para quem busca trabalho"],
+    "Find work and create a portfolio": ["Buscar trabajo y crear un portafolio", "Buscar trabalho e criar um portfólio"],
+    "Explore Industries and see an example profile. Creating a portfolio is not yet available.": [
+      "Explora Industries y consulta un perfil de ejemplo. Crear un portafolio aún no está disponible.",
+      "Explore Industries e veja um perfil de exemplo. A criação de portfólios ainda não está disponível."
+    ],
+    "Explore Industries": ["Explorar Industries", "Explorar Industries"],
+    "See example portfolio": ["Ver portafolio de ejemplo", "Ver portfólio de exemplo"],
+    "For employers": ["Para empleadores", "Para empregadores"],
+    "See how Portfolios could help employers explore people's work. The examples are fictional and hiring is not available.": [
+      "Descubre cómo Portfolios podría ayudar a empleadores a explorar el trabajo de las personas. Los ejemplos son ficticios y no se puede contratar desde aquí.",
+      "Veja como Portfolios poderia ajudar empregadores a explorar o trabalho das pessoas. Os exemplos são fictícios e não é possível contratar por aqui."
+    ],
+    "Explore Portfolios": ["Explorar Portfolios", "Explorar Portfolios"],
+    "Work with us": ["Trabaja con nosotros", "Trabalhe conosco"],
+    "Interested in working with C-12 or Workars?": ["¿Te interesa trabajar con C-12 o Workars?", "Tem interesse em trabalhar com C-12 ou Workars?"],
+    "A contact destination has not been configured. This button does not collect information or send an application.": [
+      "Aún no se ha configurado un destino de contacto. Este botón no recopila información ni envía una solicitud.",
+      "Ainda não foi configurado um destino de contato. Este botão não coleta informações nem envia uma candidatura."
+    ],
+    "Work with us · coming later": ["Trabaja con nosotros · próximamente", "Trabalhe conosco · em breve"],
     "One work network. Two ways to explore.": ["Una red de trabajo. Dos formas de explorar.", "Uma rede de trabalho. Duas formas de explorar."],
     "Industries help people discover opportunities. Portfolios show evidence and feedback by completed work, for workers in every field. This static prototype has no live listings or user activity.": [
       "Industries ayuda a descubrir oportunidades. Portfolios muestra evidencias y comentarios sobre trabajos realizados, para trabajadores de cualquier sector. Este prototipo estático no tiene ofertas activas ni actividad de usuarios.",
