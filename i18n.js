@@ -1,5 +1,7 @@
 (() => {
   const entries = {
+    "Industries": ["Industrias", "Indústrias"],
+    "Portfolios": ["Portafolios", "Portfólios"],
     "Tell us a little about yourself and how you would like to collaborate. We will review every message and reply by email if there is a fit.": ["Cuéntanos un poco sobre ti y cómo te gustaría colaborar. Revisaremos cada mensaje y te responderemos por correo si hay afinidad.", "Conte um pouco sobre você e como gostaria de colaborar. Vamos analisar cada mensagem e responder por e-mail se houver afinidade."],
     "Full name": ["Nombre completo", "Nome completo"],
     "City and country (optional)": ["Ciudad y país (opcional)", "Cidade e país (opcional)"],
@@ -757,7 +759,12 @@
         window.location.assign(next.href);
       });
       wrapper.append(label, select);
-      nav.append(wrapper);
+      const actions = document.createElement("div");
+      actions.className = "workars-nav-actions";
+      const cta = nav.querySelector(".workars-nav-cta");
+      if (cta) actions.append(cta);
+      actions.append(wrapper);
+      nav.append(actions);
     }
 
     for (const link of document.querySelectorAll("a[href]")) {
