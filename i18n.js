@@ -279,7 +279,7 @@
       "ATP é uma proposta de pontos para resumir evidências verificáveis relacionadas ao trabalho e à experiência. Não foram aprovados nem implementados critérios, fórmulas, pesos, valores de pontos ou pontuações validadas. O perfil de exemplo não tem pontuação; as fórmulas experimentais anteriores de reputação não estão aprovadas."
     ],
     "Separate evidence domains": ["Ámbitos de evidencia separados", "Áreas de evidência distintas"],
-    "Veritas Core concerns content. Aura concerns work context.": ["Veritas Core trata de conteúdo. Aura trata del contexto laboral.", "Veritas Core trata de conteúdo. Aura trata do contexto de trabalho."],
+    "Veritas Core concerns content. Aura concerns work context.": ["Veritas Core trata del contenido. Aura trata del contexto laboral.", "Veritas Core trata de conteúdo. Aura trata do contexto de trabalho."],
     "The existing local backend can store a content claim, source reference, human finding, notes, and limitations. It does not automatically research sources, verify a claim, or produce a certificate. No connection sends Veritas reports into an Aura profile or score.": [
       "El backend local existente puede guardar una afirmación sobre contenido, una referencia a la fuente, una conclusión humana, notas y limitaciones. No investiga fuentes automáticamente, no verifica afirmaciones ni emite certificados. Ninguna conexión envía informes de Veritas a un perfil o puntuación de Aura.",
       "O backend local existente pode armazenar uma alegação sobre conteúdo, referência à fonte, conclusão humana, anotações e limitações. Ele não pesquisa fontes automaticamente, não verifica alegações nem emite certificados. Nenhuma conexão envia relatórios do Veritas para um perfil ou pontuação do Aura."
@@ -288,8 +288,8 @@
       "En el futuro, un vínculo autorizado a un proyecto podría citar un informe delimitado de Veritas como evidencia sobre ese proyecto, no como juicio o puntuación automática sobre un trabajador. Todo intercambio requiere un propósito explícito, autorización, atribución de la fuente, límites y una vía para impugnar un vínculo incorrecto.",
       "No futuro, um vínculo autorizado a um projeto poderia citar um relatório delimitado do Veritas como evidência sobre aquele projeto, não como julgamento ou pontuação automática de um trabalhador. Qualquer compartilhamento exige finalidade explícita, autorização, atribuição da fonte, limites e uma forma de contestar um vínculo incorreto."
     ],
-    "Workars · proposed owner and provider": ["Workars · titular e provedora propostos", "Workars · titular e provedora propostas"],
-    "C-12 · proposed subsidiary owner": ["C-12 · titular subsidiaria proposta", "C-12 · titular subsidiária proposta"],
+    "Workars · proposed owner and provider": ["Workars · titular y proveedora propuestos", "Workars · titular e provedora propostas"],
+    "C-12 · proposed subsidiary owner": ["C-12 · titular subsidiaria propuesta", "C-12 · titular subsidiária proposta"],
     "Aura Trust · work and experience context": ["Aura Trust · contexto laboral y de experiencias", "Aura Trust · contexto de trabalho e experiências"],
     "Veritas Core · content evidence review": ["Veritas Core · revisión de evidencias de contenido", "Veritas Core · análise de evidências de conteúdo"],
     "The ownership diagram reflects a proposed product direction, not a confirmed corporate structure. Earlier project documents describe a different product arrangement. No transfer, legal subsidiary, ownership right, or technical integration is established; reconcile the model and obtain appropriate professional review before making legal or operational claims.": [
