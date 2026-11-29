@@ -1709,3 +1709,21 @@ nav a {
 .workars-doc-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 #structure .structure-stack + .structure-stack { margin-top: 1.5rem; }
 #structure .policy-banner { margin-top: 2rem; }
+
+/* Waitlist */
+.workars-waitlist { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+.workars-waitlist h2 { color: var(--primary); font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -0.04em; }
+.workars-waitlist p { color: var(--muted); line-height: 1.65; }
+.workars-waitlist-form { display: grid; gap: 0.75rem; background: #fff; border-radius: 16px; padding: 1.5rem; box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+.workars-waitlist-form > label { font-weight: 700; }
+.workars-waitlist-form input[type="email"] { padding: 0.8rem 0.9rem; border: 1px solid #ccd; border-radius: 10px; font: inherit; }
+.workars-waitlist-form fieldset { border: 0; padding: 0; margin: 0; display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.workars-waitlist-form legend { font-weight: 700; margin-bottom: 0.4rem; }
+.workars-waitlist-form fieldset label, .waitlist-consent { display: flex; gap: 0.5rem; align-items: flex-start; font-weight: 400; }
+.waitlist-consent span { color: var(--muted); font-size: 0.92rem; }
+.waitlist-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.waitlist-status { min-height: 1.4em; margin: 0; font-weight: 600; }
+.waitlist-status[data-state="ok"] { color: #1a7f4b; }
+.waitlist-status[data-state="error"] { color: #b42318; }
+.waitlist-fineprint { margin: 0; font-size: 0.85rem; }
+@media (max-width: 820px) { .workars-waitlist { grid-template-columns: 1fr; } }
