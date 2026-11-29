@@ -1,5 +1,7 @@
 # Aura Trust — product concept
 
+**Language:** [English](aura-trust.md) · [Español](aura-trust.es.md) · [Português](aura-trust.pt.md)
+
 **Status:** Workars planning document. Not a live product, score, verification service, legal policy, or evidence that the requested corporate structure exists.
 
 ## Public name and purpose

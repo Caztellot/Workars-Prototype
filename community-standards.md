@@ -1,5 +1,7 @@
 # Workars Community Standards — planning draft
 
+**Language:** [English](community-standards.md) · [Español](community-standards.es.md) · [Português](community-standards.pt.md)
+
 **Status:** Internal planning draft, not an active moderation policy or legal advice. Requires operational and legal review before launch.
 
 ## Expected conduct

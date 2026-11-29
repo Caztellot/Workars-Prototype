@@ -1,5 +1,7 @@
 # Workars Accessibility and Safety — planning draft
 
+**Language:** [English](accessibility-and-safety-standard.md) · [Español](accessibility-and-safety-standard.es.md) · [Português](accessibility-and-safety-standard.pt.md)
+
 **Status:** Internal product-planning draft. Not a compliance certification, operational safety program, or legal advice. Requires accessibility, safety, and jurisdiction-specific professional review.
 
 ## Accessibility

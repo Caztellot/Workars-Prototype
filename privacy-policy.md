@@ -1,5 +1,7 @@
 # Workars Privacy Notice — planning draft
 
+**Language:** [English](privacy-policy.md) · [Español](privacy-policy.es.md) · [Português](privacy-policy.pt.md)
+
 **Status:** Internal product-planning draft. Not a statement about a live service, legal advice, or a final notice. Obtain qualified privacy and legal review for each intended jurisdiction before collecting personal information.
 
 ## Current prototype

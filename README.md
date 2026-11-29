@@ -1,5 +1,7 @@
 # Workars.com prototype
 
+**Language:** [English](README.md) · [Español](README.es.md) · [Português](README.pt.md)
+
 Static, self-contained concept prototype for Workars.com. Start by opening `index.html` in a browser; no package installation or server is required.
 
 ## Pages

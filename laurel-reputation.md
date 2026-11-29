@@ -1,5 +1,7 @@
 # Laurel — reputation and work-experience concept
 
+**Language:** [English](laurel-reputation.md) · [Español](laurel-reputation.es.md) · [Português](laurel-reputation.pt.md)
+
 **Status:** Internal planning draft for the Workars prototype. Not a live service, legal policy, or advice. No submissions, verification, moderation, or public records are active.
 
 ## Purpose and boundaries

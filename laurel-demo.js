@@ -14,6 +14,54 @@
   const distribution = document.getElementById("laurel-distribution");
   const announcement = document.getElementById("laurel-demo-announcement");
   const feed = document.getElementById("laurel-feed");
+  const translate = (text) =>
+    typeof window.workarsTranslateText === "function" ? window.workarsTranslateText(text) : text;
+  const language = () => window.workarsLanguage || "en";
+  const format = (template, values) => {
+    let result = translate(template);
+    for (const [key, value] of Object.entries(values)) {
+      result = result.replaceAll(`{${key}}`, value);
+    }
+    return result;
+  };
+  const number = (value) =>
+    new Intl.NumberFormat(language() === "pt" ? "pt-BR" : language()).format(value);
+  const categoryCount = (kind, value) => {
+    const forms = {
+      es: {
+        positive: ["positivo", "positivos"],
+        neutral: ["neutral", "neutrales"],
+        negative: ["negativo", "negativos"]
+      },
+      pt: {
+        positive: ["positivo", "positivos"],
+        neutral: ["neutro", "neutros"],
+        negative: ["negativo", "negativos"]
+      }
+    };
+    const locale = forms[language()];
+    const label = locale ? locale[kind][value === 1 ? 0 : 1] : kind;
+    return `${number(value)} ${label}`;
+  };
+  const laurelCategoryCount = (kind, value) => {
+    if (language() === "en") return categoryCount(kind, value);
+    const laurel = language() === "pt"
+      ? value === 1 ? "Laurel fictício" : "Laureles fictícios"
+      : value === 1 ? "Laurel ficticio" : "Laureles ficticios";
+    const adjective = {
+      es: {
+        positive: value === 1 ? "positivo" : "positivos",
+        neutral: value === 1 ? "neutral" : "neutrales",
+        negative: value === 1 ? "negativo" : "negativos"
+      },
+      pt: {
+        positive: value === 1 ? "positivo" : "positivos",
+        neutral: value === 1 ? "neutro" : "neutros",
+        negative: value === 1 ? "negativo" : "negativos"
+      }
+    }[language()][kind];
+    return `${number(value)} ${laurel} ${adjective}`;
+  };
 
   if (
     !profileSelect || !profileName || !profileRole || !statueFrame || !statue ||
@@ -98,11 +146,11 @@
     if (!template) throw new Error(`Unknown Laurel sentiment: ${sentiment}`);
     return {
       sentiment,
-      label: template.label,
+      label: translate(template.label),
       symbol: template.symbol,
-      role: template.role,
-      text: template.text,
-      project: projects[index % projects.length]
+      role: translate(template.role),
+      text: translate(template.text),
+      project: translate(projects[index % projects.length])
     };
   }
 
@@ -133,7 +181,7 @@
 
     const sample = document.createElement("span");
     sample.className = "sample-label";
-    sample.textContent = `${review.role} · fictional demo · not a real review`;
+    sample.textContent = `${review.role} · ${translate("fictional demo · not a real review")}`;
 
     const project = document.createElement("h3");
     project.textContent = review.project;
@@ -154,36 +202,53 @@
     const totals = { positive: 0, neutral: 0, negative: 0 };
     for (const review of reviews) totals[review.sentiment] += 1;
 
-    profileName.textContent = profile.name;
-    profileRole.textContent = profile.role;
+    profileName.textContent = translate(profile.name);
+    profileRole.textContent = translate(profile.role);
     statueFrame.dataset.profileType = profileKey;
     statue.dataset.profileType = profileKey;
     statue.setAttribute(
       "aria-label",
-      `Generic demonstration statuette; profile type is ${profile.accessibleType}. Type is explicitly selected, not inferred.`
+      format("Generic demonstration statuette; profile type is {type}. Type is explicitly selected, not inferred.", {
+        type: translate(profile.accessibleType)
+      })
     );
     personStatue.classList.toggle("is-hidden", profileKey === "entity");
     entityStatue.classList.toggle("is-hidden", profileKey !== "entity");
     statueMark.textContent = profile.mark;
-    statueCaption.textContent = profile.typeLabel;
+    statueCaption.textContent = translate(profile.typeLabel);
 
-    count.textContent = String(reviews.length);
-    pendant.setAttribute("aria-label", `${reviews.length} fictional Laurels`);
+    count.textContent = number(reviews.length);
+    pendant.setAttribute(
+      "aria-label",
+      format("{count} fictional Laurels", { count: number(reviews.length) })
+    );
     wreath.replaceChildren(...reviews.map((review) => {
       const leaf = document.createElement("span");
       leaf.className = `laurel-leaf laurel-leaf--${review.sentiment}`;
       return leaf;
     }));
 
-    distribution.textContent =
-      `${totals.positive} positive · ${totals.neutral} neutral · ` +
-      `${totals.negative} negative fictional Laurel${reviews.length === 1 ? "" : "s"}`;
-    announcement.textContent =
-      `Demo only: ${reviews.length} fictional Laurels; ${totals.positive} positive, ` +
-      `${totals.neutral} neutral, ${totals.negative} negative. No Laurel score or ATP is calculated.`;
+    distribution.textContent = format(
+      "{positive} · {neutral} · {negative}",
+      {
+        positive: laurelCategoryCount("positive", totals.positive),
+        neutral: laurelCategoryCount("neutral", totals.neutral),
+        negative: laurelCategoryCount("negative", totals.negative)
+      }
+    );
+    announcement.textContent = format(
+      "Demo only: {count} fictional Laurels; {positive} positive, {neutral} neutral, {negative} negative. No Laurel score or ATP is calculated.",
+      {
+        count: number(reviews.length),
+        positive: categoryCount("positive", totals.positive),
+        neutral: categoryCount("neutral", totals.neutral),
+        negative: categoryCount("negative", totals.negative)
+      }
+    );
     feed.replaceChildren(...reviews.map(makeReviewCard));
   }
 
   profileSelect.addEventListener("change", () => renderProfile(profileSelect.value));
+  window.addEventListener("workars:language-ready", () => renderProfile(profileSelect.value));
   renderProfile(profileSelect.value);
 })();

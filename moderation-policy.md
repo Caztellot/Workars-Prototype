@@ -1,5 +1,7 @@
 # Workars Moderation Policy — planning draft
 
+**Language:** [English](moderation-policy.md) · [Español](moderation-policy.es.md) · [Português](moderation-policy.pt.md)
+
 **Status:** Internal product-planning draft. No moderation team or process is active. Not legal advice; requires operational, safety, and jurisdiction-specific legal review.
 
 ## Scope and principles

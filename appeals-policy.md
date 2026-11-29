@@ -1,5 +1,7 @@
 # Workars Appeals — planning draft
 
+**Language:** [English](appeals-policy.md) · [Español](appeals-policy.es.md) · [Português](appeals-policy.pt.md)
+
 **Status:** Internal planning draft. No appeals process currently operates. This document is not legal advice and needs operational and legal review before use.
 
 ## What should be appealable

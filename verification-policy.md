@@ -1,5 +1,7 @@
 # Workars Verification — planning draft
 
+**Language:** [English](verification-policy.md) · [Español](verification-policy.es.md) · [Português](verification-policy.pt.md)
+
 **Status:** Internal planning draft. No verification checks or badges are active. Not legal advice or an endorsement framework; requires privacy, security, and legal review before implementation.
 
 ## Limited purpose

@@ -1,5 +1,7 @@
 # Workars Terms — planning draft
 
+**Language:** [English](terms-and-conditions.md) · [Español](terms-and-conditions.es.md) · [Português](terms-and-conditions.pt.md)
+
 **Status:** Internal product-planning draft. Not legal advice, a binding agreement, or evidence that Workars is operating. Requires qualified legal review and jurisdiction-specific adaptation before use.
 
 ## Prototype status
