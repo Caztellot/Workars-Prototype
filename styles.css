@@ -1740,3 +1740,11 @@ nav a {
   .workars-page .nav { display: flex; flex-wrap: wrap; }
   .workars-nav-actions { margin-left: auto; }
 }
+
+/* Profile page on phones: Profile information card first, other sidebar cards after the main column */
+@media (max-width: 850px) {
+  .profile-sidebar { display: contents; }
+  .profile-layout > .profile-main { order: 0; }
+  .profile-sidebar > .laurel-profile-info { order: -1; }
+  .profile-sidebar > .sidebar-card:not(.laurel-profile-info) { order: 1; }
+}
