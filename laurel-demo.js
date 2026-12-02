@@ -40,11 +40,12 @@
       }
     };
     const locale = forms[language()];
-    const label = locale ? locale[kind][value === 1 ? 0 : 1] : kind;
+    if (!locale) return number(value);
+    const label = locale[kind][value === 1 ? 0 : 1];
     return `${number(value)} ${label}`;
   };
   const laurelCategoryCount = (kind, value) => {
-    if (language() === "en") return categoryCount(kind, value);
+    if (language() === "en") return `${number(value)} ${kind}`;
     const laurel = language() === "pt"
       ? value === 1 ? "Laurel fictício" : "Laureles fictícios"
       : value === 1 ? "Laurel ficticio" : "Laureles ficticios";
