@@ -101,7 +101,7 @@
   const profiles = {
     unspecified: {
       name: "Riley Morgan",
-      role: "Operations and digital support · Fictional demo · Not verified",
+      role: "Operations and digital support · Not verified",
       typeLabel: "Not specified / neutral · generic demo statuette",
       accessibleType: "not specified, neutral representation",
       mark: "—",
@@ -109,7 +109,7 @@
     },
     man: {
       name: "Fictional worker example",
-      role: "Operations support · Fictional demo · Not verified",
+      role: "Operations support · Not verified",
       typeLabel: "Man · explicitly selected fictional example",
       accessibleType: "man, explicitly selected for this fictional demo",
       mark: "M",
@@ -117,7 +117,7 @@
     },
     woman: {
       name: "Fictional worker example",
-      role: "Project coordination · Fictional demo · Not verified",
+      role: "Project coordination · Not verified",
       typeLabel: "Woman · explicitly selected fictional example",
       accessibleType: "woman, explicitly selected for this fictional demo",
       mark: "W",
@@ -125,7 +125,7 @@
     },
     nonbinary: {
       name: "Fictional worker example",
-      role: "Digital support · Fictional demo · Not verified",
+      role: "Digital support · Not verified",
       typeLabel: "Non-binary · explicitly selected fictional example",
       accessibleType: "non-binary, explicitly selected for this fictional demo",
       mark: "NB",
@@ -133,8 +133,8 @@
     },
     entity: {
       name: "Fictional organization example",
-      role: "Institution / entity · Fictional demo · Not verified",
-      typeLabel: "Institution / entity · fictional example",
+      role: "Institution / entity · Not verified",
+      typeLabel: "Institution / entity",
       accessibleType: "institution or entity, explicitly selected for this fictional demo",
       mark: "ORG",
       sentiments: ["positive", "positive", "neutral", "negative", "negative"]
@@ -181,7 +181,7 @@
 
     const sample = document.createElement("span");
     sample.className = "sample-label";
-    sample.textContent = `${review.role} · ${translate("fictional demo · not a real review")}`;
+    sample.textContent = `${review.role} · ${language() === "en" ? "not a real review" : translate("fictional demo · not a real review")}`;
 
     const project = document.createElement("h3");
     project.textContent = review.project;

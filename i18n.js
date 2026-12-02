@@ -152,7 +152,7 @@
       "Prototipo conceptual únicamente. No hay cuentas de Laurel, informes, verificaciones de identidad, respuestas, registros públicos ni anonimato protegido activos. Todos los ejemplos son ficticios; no ingreses información personal.",
       "Protótipo conceitual apenas. Não há contas do Laurel, denúncias, verificações de identidade, respostas, registros públicos ou anonimato protegido ativos. Todos os exemplos abaixo são fictícios; não insira informações pessoais."
     ],
-    "Entire profile is a fictional design example. No worker account, work evidence, comments, reviews, verification, or availability data is real.": [
+    "This entire profile is a fictional design example. No worker account, work evidence, comments, reviews, verification, or availability data is real.": [
       "Todo el perfil es un ejemplo de diseño ficticio. Ninguna cuenta de trabajador, evidencia laboral, comentario, reseña, verificación ni dato de disponibilidad es real.",
       "Todo o perfil é um exemplo de design fictício. Nenhuma conta de trabalhador, evidência de trabalho, comentário, avaliação, verificação ou dado de disponibilidade é real."
     ],
@@ -438,7 +438,7 @@
     "Sample worker profile · fictional": ["Perfil de trabajador de ejemplo · ficticio", "Perfil de trabalhador de exemplo · fictício"],
     "Portfolio wall · sample data": ["Muro de portafolio · datos de ejemplo", "Mural de portfólio · dados de exemplo"],
     "Work, with its own context": ["El trabajo, con su propio contexto", "Trabalho com contexto próprio"],
-    "This same Workars profile can be discovered through Industries or Portfolios. Its shared Laurel wall holds comments and reviews connected to work; each one is a Laurel, not a separate Laurel account.": [
+    "This same Workars profile can be discovered through Industries or Portfolios. Its shared Laurel wall holds comments and reviews connected to work; each one is a Laurel, not a separate account.": [
       "Este mismo perfil de Workars se puede encontrar en Industrias o Portafolios. Su muro Laurel compartido reúne comentarios y reseñas vinculados al trabajo; cada uno es un Laurel, no una cuenta separada de Laurel.",
       "Este mesmo perfil da Workars pode ser encontrado em Indústrias ou Portfólios. Seu mural Laurel compartilhado reúne comentários e avaliações relacionados ao trabalho; cada um é um Laurel, não uma conta separada do Laurel."
     ],
@@ -468,7 +468,7 @@
       "Roteiro de aula e exercício de exemplo, sem registros ou resultados de estudantes."
     ],
     "Shared Workars profile wall": ["Muro compartido del perfil de Workars", "Mural compartilhado do perfil da Workars"],
-    "Muro de Laureles · Laurel wall": ["Muro de Laureles · muro Laurel", "Mural de Laureles · mural Laurel"],
+    "Laurel wall": ["Muro de Laureles · muro Laurel", "Mural de Laureles · mural Laurel"],
     "Fictional demo only": ["Solo demostración ficticia", "Apenas demonstração fictícia"],
     "Every comment or review shown here is a Laurel. These sample entries are fictional and attached to example work; this wall cannot accept or publish posts.": [
       "Cada comentario o reseña que se muestra aquí es un Laurel. Estas entradas de ejemplo son ficticias y están vinculadas a trabajos ilustrativos; este muro no puede recibir ni publicar contenido.",
@@ -488,23 +488,23 @@
     ],
     "Negative Laurel": ["Laurel negativo", "Laurel negativo"],
     "Fictional employer · not a real review": ["Empleador ficticio · no es una reseña real", "Empregador fictício · não é uma avaliação real"],
-    "Operations and digital support · Fictional demo · Profile type not specified · Not verified": [
+    "Operations and digital support · Profile type not specified · Not verified": [
       "Operaciones y soporte digital · Demostración ficticia · Tipo de perfil no especificado · Sin verificar",
       "Operações e suporte digital · Demonstração fictícia · Tipo de perfil não especificado · Não verificado"
     ],
-    "Operations support · Fictional demo · Not verified": [
+    "Operations support · Not verified": [
       "Apoyo operativo · Demostración ficticia · Sin verificar",
       "Suporte operacional · Demonstração fictícia · Não verificado"
     ],
-    "Project coordination · Fictional demo · Not verified": [
+    "Project coordination · Not verified": [
       "Coordinación de proyectos · Demostración ficticia · Sin verificar",
       "Coordenação de projetos · Demonstração fictícia · Não verificado"
     ],
-    "Digital support · Fictional demo · Not verified": [
+    "Digital support · Not verified": [
       "Soporte digital · Demostración ficticia · Sin verificar",
       "Suporte digital · Demonstração fictícia · Não verificado"
     ],
-    "Institution / entity · Fictional demo · Not verified": [
+    "Institution / entity · Not verified": [
       "Institución / entidad · Demostración ficticia · Sin verificar",
       "Instituição / entidade · Demonstração fictícia · Não verificada"
     ],
@@ -516,10 +516,10 @@
     "Representation is explicit": ["La representación es explícita", "A representação é explícita"],
     "Choose a fictional profile type": ["Elige un tipo de perfil ficticio", "Escolha um tipo de perfil fictício"],
     "Not specified / neutral": ["No especificado / neutral", "Não especificado / neutro"],
-    "Man · fictional example": ["Hombre · ejemplo ficticio", "Homem · exemplo fictício"],
-    "Woman · fictional example": ["Mujer · ejemplo ficticio", "Mulher · exemplo fictício"],
-    "Non-binary · fictional example": ["Persona no binaria · ejemplo ficticio", "Pessoa não binária · exemplo fictício"],
-    "Institution / entity · fictional example": ["Institución / entidad · ejemplo ficticio", "Instituição / entidade · exemplo fictício"],
+    "Man": ["Hombre · ejemplo ficticio", "Homem · exemplo fictício"],
+    "Woman": ["Mujer · ejemplo ficticio", "Mulher · exemplo fictício"],
+    "Non-binary": ["Persona no binaria · ejemplo ficticio", "Pessoa não binária · exemplo fictício"],
+    "Institution / entity": ["Institución / entidad · ejemplo ficticio", "Instituição / entidade · exemplo fictício"],
     "The type is chosen for this illustration, never inferred from a name or appearance. The selector only changes local demo content.": [
       "El tipo se elige para esta ilustración y nunca se infiere a partir del nombre o la apariencia. El selector solo cambia el contenido local de la demostración.",
       "O tipo é escolhido para esta ilustração, nunca inferido pelo nome ou pela aparência. O seletor altera apenas o conteúdo local da demonstração."
@@ -543,7 +543,7 @@
       "Los trabajadores podrían presentar evidencias pertinentes de sus proyectos, ya sea que su labor sea digital, creativa, práctica, local, profesional o comunitaria.",
       "Os trabalhadores poderiam apresentar evidências relevantes de seus projetos, seja em trabalhos digitais, criativos, práticos, locais, profissionais ou comunitários."
     ],
-    "Operations and digital support · Fictional demo · Not verified": [
+    "Operations and digital support · Not verified": [
       "Operaciones y soporte digital · Demostración ficticia · Sin verificar",
       "Operações e suporte digital · Demonstração fictícia · Não verificado"
     ],
