@@ -626,7 +626,13 @@
     "Fictional work examples across industries for the Workars.com static concept.": [
       "Ejemplos ficticios de trabajo en distintos sectores para el concepto estático de Workars.com.",
       "Exemplos fictícios de trabalho em diferentes áreas para o conceito estático da Workars.com."
-    ]
+    ],
+    "A solution in 24 hours": ["Una solución en 24 horas", "Uma solução em 24 horas"],
+    "Employers and workers can aim to find a solution on Workars within 24 hours. The day after an informed decision (booking an appointment, hiring or having hired), the background turns brighter to celebrate it. The background color is a demo estimate of your weather and air quality; use the Ambient background control to choose it manually or allow an approximate location.": [
+      "Empleadores y trabajadores pueden aspirar a encontrar una solución en Workars en 24 horas. Al día siguiente de una decisión informada (agendar una cita, contratar o haber contratado), el fondo se vuelve más luminoso para celebrarla. El color del fondo es una estimación de demostración de tu clima y calidad del aire; usa el control Fondo ambiental para elegirlo manualmente o permitir una ubicación aproximada.",
+      "Empregadores e trabalhadores podem buscar uma solução na Workars em 24 horas. No dia seguinte a uma decisão informada (agendar uma consulta, contratar ou ter contratado), o fundo fica mais luminoso para celebrar. A cor do fundo é uma estimativa de demonstração do seu clima e qualidade do ar; use o controle Fundo ambiental para escolhê-lo manualmente ou permitir uma localização aproximada."
+    ],
+    "Goal, not a guarantee: there are no live opportunities, accounts or hiring yet.": ["Meta, no garantía: todavía no hay oportunidades activas, cuentas ni contratación.", "Meta, não garantia: ainda não há oportunidades ativas, contas nem contratação."]
   };
 
   const metadata = {
