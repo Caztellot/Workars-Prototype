@@ -1759,7 +1759,6 @@ nav a {
 :root[data-ambient="rain"] { --amb-a: #d3eae6; --amb-b: #d1e2ec; --amb-accent: #d9902b; }
 :root[data-ambient="night"] { --amb-a: #dbdbf0; --amb-b: #ecdfe4; --amb-accent: #e8967a; }
 :root[data-ambient="poor"] { --amb-a: #ece9e4; --amb-b: #e3e6e8; --amb-accent: #8fa39b; }
-:root[data-ambient-moment="tomorrow"] { --amb-glow: 0.38; }
 
 body::before {
   content: "";
@@ -1793,23 +1792,29 @@ body::before {
 .workars-promise .promise-slogan-alt { margin: 0 0 1rem; color: var(--muted); font-style: italic; }
 .workars-promise p { max-width: 62ch; margin: 0.5rem auto 0; }
 
-.ambient-panel {
+.consent-banner {
   position: fixed;
+  left: 1rem;
   right: 1rem;
   bottom: 1rem;
-  z-index: 40;
-  max-width: min(22rem, calc(100vw - 2rem));
+  z-index: 50;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.1rem 1.25rem;
   background: #fff;
   color: var(--text);
   border: 1px solid var(--border);
-  border-radius: 0.9rem;
+  border-radius: 1rem;
   box-shadow: var(--shadow);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
+  max-height: 80vh;
+  overflow: auto;
 }
-.ambient-panel summary { cursor: pointer; padding: 0.6rem 0.9rem; font-weight: 600; }
-.ambient-panel summary:focus-visible, .ambient-panel button:focus-visible, .ambient-panel select:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
-.ambient-body { padding: 0 0.9rem 0.9rem; display: grid; gap: 0.6rem; max-height: 70vh; overflow: auto; }
-.ambient-body p { margin: 0; }
-.ambient-field { display: grid; gap: 0.2rem; }
-.ambient-field select { padding: 0.4rem; border-radius: 0.5rem; border: 1px solid var(--border); font: inherit; }
-.ambient-fineprint { color: var(--muted); font-size: 0.8rem; }
+.consent-banner h2 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+.consent-banner p { margin: 0 0 0.6rem; }
+.consent-detail { color: var(--muted); font-size: 0.85rem; }
+.consent-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.consent-banner button:focus-visible, .ambient-prefs:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.ambient-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; padding: 0.75rem 0; font-size: 0.85rem; color: var(--text); }
+.ambient-strip p { margin: 0; }
+.ambient-prefs { background: none; border: 1px solid var(--border); border-radius: 999px; padding: 0.35rem 0.8rem; color: var(--primary); text-decoration: underline; font: inherit; font-size: 0.85rem; }
